@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/owl.carousel.css">
+    <link rel="stylesheet" href="css/owl.theme.default.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-top" id="top">
+        <p>Miễn phí học thử buổi đầu tiên cho tất cả các khóa học online/offline</p>
+    </div>
+    <div class="container header">
+            <div class="form-search form-search-hidden">
+            <div id="search-close">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+                <div class="btn-input">
+                    <input type="text" placeholder="Tên sản phẩm"> 
+                </div>
+                <!-- text-end:  nằm vị trí cuối cùng trong col-2 -->
+                <div class="btn-icon">
+                    <button><i class="fa-solid fa-search"></i></button>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-xxl-4 col-6 logo">
+                    <button id="btn-nav"><i class="fa-solid fa-bars"></i></button>
+                    <img src="images/logo.png" alt="" class="w-100">
+                </div>
+                <div class="col-xxl-4 form-search d-none d-xxl-flex">
+                        <div class="btn-input">
+                            <input type="text" placeholder="Tên sản phẩm"> 
+                        </div>
+                        <!-- text-end:  nằm vị trí cuối cùng trong col-2 -->
+                        <div class="btn-icon">
+                            <button><i class="fa-solid fa-search"></i></button>
+                        </div>
+                </div>
+                <div class="col-xxl-4 col-6 nav-icon">
+                    <ul>
+                        <li class="li-text"><p>Hotline: <br> <span>034 7839 502</span></p></li>
+                        <li class="li-icon"><a href="#" id="btn-search-1"><i class="fa-solid fa-search"></i></a></li>
+                        <li class="li-icon"><a href="#"><i class="fa-solid fa-user"></i></a></li>
+                        <li class="li-icon"><a href="#"><i class="fa-solid fa-heart"></i></a></li>
+                        <li class="li-icon"><a href="cart.html"><i class="fa-solid fa-basket-shopping"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+    </div>
+    </div>
+    <nav class="bg-nav" id="menu">
+        <button id="menu-close"><i class="fa-solid fa-close"></i></button>
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="introduce.html">Giới thiệu</a></li>
+            <li><a href="course.html">Học Offline</a></li>
+            <li><a href="course.html">Học Online</a></li>
+            <li><a href="book.html">Sách</a></li>
+            <li><a href="test-document.html">Đề thi</a></li>
+            <li><a href="test-document.html">Tài liệu</a></li>
+            <li>
+                <ul class="bar-icon">
+                    <li><a href="#" id="btn-search-2"><i class="fa-solid fa-search"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-user"></i></a></li>
+                    <li><a href="#"><i class="fa-solid fa-heart"></i></a></li>
+                    <li><a href="cart.html"><i class="fa-solid fa-basket-shopping"></i></a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <div class="carousel" id="banner" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button data-bs-target="#banner" data-bs-slide-to="0" class="active"></button>
+            <button data-bs-target="#banner" data-bs-slide-to="1"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                   <img src="images/slider1.png" alt="" class="w-100 d-block">
+                   <div class="carousel-caption">
+                    <h3>KHÓA ONLINE VẬT LÝ</h3>
+                    <h1>ÔN THI THPT QG<br>CẤU TRÚC ĐỀ MỚI</h1>
+                    <h2>Giá chỉ <span>500k/Full khoá</span></h2>
+                    <button class="btn-shopnow">Đăng ký ngay</button>
+                   </div>
+
+            </div>
+            <div class="carousel-item">
+                   <img src="images/slider2.png" alt="" class="w-100 d-block">
+                   <div class="carousel-caption">
+                    <h3>KHÓA OFFLINE VẬT LÝ</h3>
+                    <h1>ÔN THI THPT QG<br>CẤU TRÚC ĐỀ MỚI</h1>
+                    <h2>Giá chỉ <span>250k/Buổi</span></h2>
+                    <button class="btn-shopnow">Đăng ký ngay</button>
+                   </div>
+            </div>
+        </div>
+        <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#banner">
+            <i class="fa-solid fa-chevron-circle-right"></i>
+        </button>
+        <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#banner">
+            <i class="fa-solid fa-chevron-circle-left"></i>
+        </button>
+    </div>
+    <div class="bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 section-title">
+                    <h1>KHÓA HỌC OFFLINE</h1>
+                    <h2>DÀNH CHO HỌC SINH THPT TOÀN QUỐC</h2>
+                </div>
+                <div class="owl-carousel owl-theme" id="bestseller1">
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/off-vl10-1.png" class="img1">
+                                <img src="images/off-vl10-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC OFFLINE VẬT LÝ 10</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/off-vl11-1.png" class="img1">
+                                <img src="images/off-vl11-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC OFFLINE VẬT LÝ 11</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/off-vl12-1.png" class="img1">
+                                <img src="images/off-vl12-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC OFFLINE VẬT LÝ 12</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row bg-banner">
+            <div class="banner-outside col-xl-6 col-12">
+                <a href="products.html">
+                    <div class="slide-banner">
+                        <img src="images/banner1.png" alt="" class="w-100">
+                        <h1 class="banner-text1">GIẢI CHI TIẾT <br> ĐỀ THI THPT QG 2025</h1>
+                    </div>
+                </a>
+            </div>
+            <div class="banner-outside col-xl-6 col-12">
+                <a href="products.html">
+                    <div class="slide-banner">
+                    <img src="images/banner2.png" alt="" class="w-100">
+                    <h1 class="banner-text2">SÁCH MỚI<br>ÔN THI THPT QG MÔN VẬT LÝ</h1>
+                </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 section-title">
+                    <h1>KHÓA HỌC ONLINE</h1>
+                    <h2>DÀNH CHO HỌC SINH THPT TOÀN QUỐC</h2>
+                </div>
+                <div class="owl-carousel owl-theme" id="bestseller2">
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/on-vl10-1.png" class="img1">
+                                <img src="images/on-vl10-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC ONLINE VẬT LÝ 10</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/on-vl11-1.png" class="img1">
+                                <img src="images/on-vl11-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC ONLINE VẬT LÝ 11</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                    <div class="pr-item">
+                        <div class="pr-img">
+                            <a href="course_detail.html">
+                                <img src="images/on-vl12-1.png" class="img1">
+                                <img src="images/on-vl12-2.png" class="img2">
+                            </a>
+                            <div class="pr-tag">
+                                <p>-20%</p>
+                            </div>
+                            <div class="pr-rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <ul class="pr-icon">
+                                <li><i class="fa-regular fa-heart"></i></li>
+                                <li><i class="fa-regular fa-eye"></i></li>
+                                <li><i class="fa-solid fa-cart-shopping"></i></li>
+                            </ul>
+                        </div>
+                        <a href="course_detail.html" class="pr-name">KHÓA HỌC OFFLINE VẬT LÝ 12</a>
+                        <div class="pr-price">
+                                <div class="old-price">600.000</div>
+                                <div class="new-price">500.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+                            <div class="row">
+                    <div class="col-12 section-title">
+                        <h1>SÁCH</h1>
+                        <h2>DÀNH CHO HỌC SINH THPT TOÀN QUỐC</h2>
+                    </div>
+                </div>
+                <div class="row index-book">
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                <img src="images/book-1.png" class="img1">
+                                <img src="images/book.png" class="img2">
+                                <div class="pr-tag">
+                                    <p>-20%</p>
+                                </div>
+                                <div class="pr-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <ul class="pr-icon">
+                                    <li><i class="fa-regular fa-heart"></i></li>
+                                    <li><i class="fa-regular fa-eye"></i></li>
+                                    <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">BD HSG VẬT LÝ 10</a>
+                            <div class="pr-price">
+                                    <div class="old-price">100.000</div>
+                                    <div class="new-price">80.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                <img src="images/book-2.png" class="img1">
+                                <img src="images/book.png" class="img2">
+                                <div class="pr-tag">
+                                    <p>-20%</p>
+                                </div>
+                                <div class="pr-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <ul class="pr-icon">
+                                    <li><i class="fa-regular fa-heart"></i></li>
+                                    <li><i class="fa-regular fa-eye"></i></li>
+                                    <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">HỌC TỐT VẬT LÝ 10</a>
+                            <div class="pr-price">
+                                    <div class="old-price">180.000</div>
+                                    <div class="new-price">150.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                <img src="images/book-3.png" class="img1">
+                                <img src="images/book.png" class="img2">
+                                <div class="pr-tag">
+                                    <p>-20%</p>
+                                </div>
+                                <div class="pr-rating">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                                <ul class="pr-icon">
+                                    <li><i class="fa-regular fa-heart"></i></li>
+                                    <li><i class="fa-regular fa-eye"></i></li>
+                                    <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">TỰ HỌC VẬT LÝ 10</a>
+                            <div class="pr-price">
+                                    <div class="old-price">144.000</div>
+                                    <div class="new-price">120.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                    <img src="images/book-4.png" class="img1">
+                                    <img src="images/book.png" class="img2">
+                                    <div class="pr-tag">
+                                        <p>-20%</p>
+                                    </div>
+                                    <div class="pr-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <ul class="pr-icon">
+                                        <li><i class="fa-regular fa-heart"></i></li>
+                                        <li><i class="fa-regular fa-eye"></i></li>
+                                        <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">BD HSG VẬT LÝ 11</a>
+                            <div class="pr-price">
+                                    <div class="old-price">156.000</div>
+                                    <div class="new-price">130.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                    <img src="images/book-5.png" class="img1">
+                                    <img src="images/book.png" class="img2">
+                                    <div class="pr-tag">
+                                        <p>-20%</p>
+                                    </div>
+                                    <div class="pr-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <ul class="pr-icon">
+                                        <li><i class="fa-regular fa-heart"></i></li>
+                                        <li><i class="fa-regular fa-eye"></i></li>
+                                        <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">ĐỀ HSG VẬT LÝ 11</a>
+                            <div class="pr-price">
+                                    <div class="old-price">138.000</div>
+                                    <div class="new-price">115.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                    <img src="images/book-6.png" class="img1">
+                                    <img src="images/book.png" class="img2">
+                                    <div class="pr-tag">
+                                        <p>-20%</p>
+                                    </div>
+                                    <div class="pr-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <ul class="pr-icon">
+                                        <li><i class="fa-regular fa-heart"></i></li>
+                                        <li><i class="fa-regular fa-eye"></i></li>
+                                        <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">HỌC TỐT VẬT LÝ 11</a>
+                            <div class="pr-price">
+                                    <div class="old-price">108.000</div>
+                                    <div class="new-price">90.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                    <img src="images/book-7.png" class="img1">
+                                    <img src="images/book.png" class="img2">
+                                    <div class="pr-tag">
+                                        <p>-20%</p>
+                                    </div>
+                                    <div class="pr-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <ul class="pr-icon">
+                                        <li><i class="fa-regular fa-heart"></i></li>
+                                        <li><i class="fa-regular fa-eye"></i></li>
+                                        <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">GIẢI BÀI TẬP VẬT LÝ 11</a>
+                            <div class="pr-price">
+                                    <div class="old-price">192.000</div>
+                                    <div class="new-price">160.000</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-12">
+                        <div class="pr-item">
+                            <a href="book-detail.html">
+                                <div class="pr-img">
+                                    <img src="images/book-8.png" class="img1">
+                                    <img src="images/book.png" class="img2">
+                                    <div class="pr-tag">
+                                        <p>-20%</p>
+                                    </div>
+                                    <div class="pr-rating">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <ul class="pr-icon">
+                                        <li><i class="fa-regular fa-heart"></i></li>
+                                        <li><i class="fa-regular fa-eye"></i></li>
+                                        <li><i class="fa-solid fa-cart-shopping"></i></li>
+                                    </ul>
+                                </div>
+                            </a>
+                            <a href="products-detail.html" class="pr-name">HỌC TỐT VẬT LÝ 12</a>
+                            <div class="pr-price">
+                                    <div class="old-price">144.000</div>
+                                    <div class="new-price">120.000</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </div>
+    <div class="bg-slide mt-5">
+        <div class="container">
+            <h1>KÌ THI THPT QUỐC GIA 2026</h1>
+            <div id="timer-1"></div>
+            <h2>Giảm giá 20%</h2>
+            <p>Kỳ thi THPT Quốc gia đang cận kề, đây là giai đoạn vàng để tăng tốc ôn tập và bứt phá điểm số. Bộ tài liệu + đề thi THPT QG chọn lọc, bám sát cấu trúc mới nhất, giúp học sinh nắm bản chất – luyện đúng trọng tâm – tránh học lan man. Đề có lời giải chi tiết, phân mức từ nhận biết đến vận dụng cao, phù hợp cả học sinh trung bình lẫn khá giỏi. Đặc biệt, khuyến mãi giảm 20% trong thời gian ngắn, tiết kiệm chi phí nhưng vẫn đảm bảo chất lượng ôn luyện. Đầu tư đúng tài liệu hôm nay là bước đệm vững chắc để tự tin bước vào kỳ thi quan trọng nhất của 12 năm học.</p>
+            <button class="btn-shopnow">XEM NGAY</button>
+        </div>
+    </div>
+    <div class="bg-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 section-title">
+                    <h1>CẢM NHẬN CỦA HỌC VIÊN</h1>
+                    <h2>CÁC BẠN ĐÃ TỪNG THAM GIA KHÓA HỌC</h2>
+                </div>
+                <div class="owl-carousel owl-theme" id="user-review">
+                    <div class="pr-item review">
+                        <h5>“Khóa học vật lý mang đến kiến thức nền tảng lẫn nâng cao”</h5>
+                        <p class="user-des">“Khóa học vật lý mang đến kiến thức nền tảng lẫn nâng cao một cách rõ ràng và dễ hiểu. Giáo viên trình bày logic, minh họa bằng nhiều ví dụ thực tế giúp học viên tiếp thu nhanh hơn. Các bài tập được thiết kế khoa học, từ cơ bản đến nâng cao, phù hợp cho cả người mới bắt đầu. Giao diện học tập thân thiện và tài liệu đi kèm rất đầy đủ.” </p>
+                        <div class="user-review row">
+                            <div class="col-2 img">
+                                <img src="images/user1.png" alt="">
+                            </div> 
+                            <div class="col-10 user">
+                                <p class="user-name">Lê Ngọc Kim Anh</p>
+                                <p class="user-school">Sinh viên Đại học Y Dược Tp.HCM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pr-item review">
+                        <h5>“Giáo viên khuyến khích tư duy độc lập”</h5>
+                        <p class="user-des">“Điểm ấn tượng nhất của khóa học là cách giáo viên khuyến khích tư duy độc lập và khả năng tự giải quyết vấn đề. Thay vì chỉ truyền đạt kiến thức, khóa học tạo điều kiện để học viên tự khám phá bản chất của các hiện tượng vật lý. Nhờ đó, người học không chỉ nhớ công thức mà còn hiểu sâu bản chất, giúp áp dụng linh hoạt trong thực tế và trong các kỳ thi.”</p>
+                        <div class="user-review row">
+                            <div class="col-2 img">
+                                <img src="images/user2.png" alt="">
+                            </div> 
+                            <div class="col-10 user">
+                                <p class="user-name">Nguyễn Tiến Sơn</p>
+                                <p class="user-school">Sinh viên Đại học Văn Lang</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>  
+    <div class="container">
+            <div class="row">
+                <div class="col-12 section-title">
+                    <h1>Tin tức giáo dục</h1>
+                    <h2>TIN TỨC CẬP NHẬT MỚI NHẤT</h2>
+                </div>
+                <div class="owl-carousel owl-theme" id="news">
+                    <div class="pr-item news-item"> 
+                        <a href="#">
+                            <img src="images/new1.png" alt="">
+                        </a>
+                        <p class="news-date">April 23, 2025</p>
+                        <h3>Đào tạo giáo viên khoa học cơ bản</h3>
+                        <p class="news-des">Đào tạo giáo viên gắn khoa học giáo dục và khoa học cơ bản: Hướng đi lưỡng tiện cho tương lai</p>
+                        <a href="#" class="news-readmore">Xem thêm</a>
+                    </div>
+                    <div class="pr-item news-item"> 
+                        <a href="#">
+                            <img src="images/new2.png" alt="">
+                        </a>
+                        <p class="news-date">April 23, 2025</p>
+                        <h3>Đào tạo nâng cao trình độ giáo viên</h3>
+                        <p class="news-des">Chính phủ ban hành Nghị định số 311/2025/NĐ-CP, sửa đổi, bổ sung quy định lộ trình thực hiện nâng trình độ chuẩn </p>
+                        <a href="#" class="news-readmore">Xem thêm</a>
+                    </div>
+                    <div class="pr-item news-item"> 
+                        <a href="#">
+                            <img src="images/new3.png" alt="">
+                        </a>
+                        <p class="news-date">April 23, 2025</p>
+                        <h3>Quy định về dạy thêm, học thêm</h3>
+                        <p class="news-des">Dự thảo sửa đổi Thông tư 29/2024/TT-BGDĐT về dạy thêm, học thêm cho thấy nỗ lực của Bộ GD&ĐT trong việc điều chỉnh chính sách</p>
+                        <a href="#" class="news-readmore">Xem thêm</a>
+                    </div>
+                </div>
+            </div>
+    </div>
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12 footer-content">
+                    <img src="images/logo.png" alt="" class="w-100">
+                        <p>Dạy chậm- chắc, học sâu nhớ lâu từ bản chất</p>
+                        <img src="images/qr.png" alt="">
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 footer-content">
+                    <h1>Thông tin</h1>
+                    <p><a href="#">Giới thiệu</a></p>
+                    <p><a href="#">Học sinh tiêu biểu</a></p>
+                    <p><a href="#">Khóa học tiêu biểu</a></p>
+                    <p><a href="#">Sách bán chạy</a></p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 footer-content">
+                    <h1>Hỗ trợ học tập</h1>
+                    <p><a href="#">Cách đăng ký khóa học</a></p>
+                    <p><a href="#">Hướng dẫn cách học online</a></p>
+                    <p><a href="#">Chia sẻ kinh nghiệm học tập</a></p>
+                    <p><a href="#">Thông tin tuyển sinh</a></p>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 footer-content">
+                    <h1>Liên hệ</h1>
+                    <p><i class="fa-solid fa-location-dot"></i>369 Tân Sơn, P.15 Q. Tân Bình</p>
+                    <p class="footer-place">Tp. Hồ Chí Minh</p>
+                    <p><i class="fa-solid fa-phone"></i>034 7839 502</p>
+                    <p><i class="fa-solid fa-envelope"></i>datem1107@gmail.com</p>
+                    <ul>
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-tiktok"></i></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                    </ul>
+                </div>  
+            </div>
+        </div>
+        <div class="line"></div>
+        <div class="container copyright">Copyright © 2025 Mr. Dat Em Physics</div>
+    </div>
+    <a href="#top" class="backtop"><i class="fa-solid fa-angle-double-up"></i></a>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/owl.carousel.js"></script>
+    <script src="js/jquery.countdown.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

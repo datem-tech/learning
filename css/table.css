@@ -1,0 +1,74 @@
+@media only screen and (max-width: 800px) {
+.count-box
+{
+    justify-content: left !important;
+}
+
+  #no-more-tables table,
+  #no-more-tables thead,
+  #no-more-tables tbody,
+  #no-more-tables th,
+  #no-more-tables td,
+  #no-more-tables tr {
+    display: block;
+  }
+
+  #no-more-tables thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+
+  #no-more-tables tr {
+    border: 2px solid #585757;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-color: #F1F8FF;
+  }
+
+  #no-more-tables td {
+    border: none;
+    border-bottom: 1px solid #585757;
+    position: relative;
+    padding-left: 50%;
+    white-space: normal;
+    text-align: left;
+  }
+
+  #no-more-tables td:before {
+    content: attr(data-title);
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: bold;
+    color: #333;
+  }
+
+  #no-more-tables td:last-child {
+    border-bottom: none;
+  }
+
+  #no-more-tables td .d-flex input {
+    width: 70px;
+  }
+}
+#no-more-tables img 
+{
+    width: 10vw;
+}
+.btn-minus, .btn-plus {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #F5993D;
+  background: #F5993D;
+  cursor: pointer;
+  color: white;
+}
+.qty
+{
+    border: 2px solid #F5993D;
+    text-align: center;
+}

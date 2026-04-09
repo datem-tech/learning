@@ -1,0 +1,33 @@
+.thumbnails {
+	overflow: hidden;
+	margin: 1em 0;
+	padding: 0;
+	display: flex;
+	justify-content: space-between;
+}
+
+.thumbnails li {
+	display: inline-block;
+	width: 100%;
+	margin: 5px;
+}
+.thumbnails li:nth-child(1)
+{
+	margin-left: 0px;
+}
+.thumbnails li:nth-child(4)
+{
+	margin-right: 0px;
+}
+.thumbnails img {
+	display: block;
+	min-width: 100%;
+	max-width: 100%;
+	border: 1px solid rgb(255, 255, 255);
+	box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+
+.toggle {
+	display: block;
+	margin: 10px auto 1.5em;
+}
